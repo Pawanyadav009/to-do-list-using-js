@@ -1,0 +1,47 @@
+*{
+            box-sizing: border-box;
+        }
+        .dark{
+            background-color: black;
+        }
+        .box{
+            width: 250px;
+            height: 70vh;
+            overflow: auto;
+
+            background-color: bisque;
+            border-bottom-left-radius: 5px;
+            border-bottom-right-radius: 5px;
+
+        }
+        .inputdiv{
+            height: 40px;
+            width: 250px;
+            background-color: #FFC29B;
+            padding: 8px;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+
+        }
+        #input{
+            background: transparent;
+            border: none;
+            color: white
+        }
+        .btn{
+            background-color: #B95E82;
+            color: white;
+            border: none;
+            height: 20px;
+            width: 50px;
+            border-radius: 5px;
+            margin: 5px;
+        }
+        .para1{
+            display: inline-block;
+            margin: 10px;
+            background-color: #F39F9F;
+            color: white;
+            padding: 2px;
+            border-radius: 5px;
+        }
